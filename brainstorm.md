@@ -14,13 +14,6 @@ Motioncapturing mit Accelerometer
     + Schlaggeschwindigkeit darf nicht hoch sein, Rutschgefahr  
     + spaßig?  
     + responsive?  
-* Optional (abhängig von Zeit/Präzision):  
-    + blocken  
-    + Rätseleinlagen  
-    + winken/salutieren  
-    + Schlüssel drehen  
-    + Höheneinschätzung  
-    + zeigen  
 
 **Story, setting und fester progress**  
 Schnitzeljagd als story, 
