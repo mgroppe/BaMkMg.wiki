@@ -1,4 +1,3 @@
-**﻿brainstorm:**
 **rundenbasiertes Kampfsystem mit motioncapturing**  
 Schwächensystem mit Waffen und Elementen  
 Gegner werden gebietsabhängig spawned, geben shards die Elemente aufwerten  
