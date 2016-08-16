@@ -21,6 +21,7 @@ Motioncapturing mit Accelerometer
     + Schlüssel drehen  
     + Höheneinschätzung  
     + zeigen  
+
 **Story, setting und fester progress**  
 Schnitzeljagd als story, 
  * feste GPS-Koordinaten, Abstandsmessung  
