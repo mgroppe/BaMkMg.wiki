@@ -27,4 +27,4 @@ Schnitzeljagd als story,
  * feste GPS-Koordinaten, Abstandsmessung  
 Waffen/Spielelemente werden nach und nach eingeführt  
   
-Geplante Dauer zwischen 10 und 40 Stunden  
+Geplante Spiel-Dauer zwischen 10 und 40 Stunden  
