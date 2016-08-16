@@ -28,3 +28,6 @@ Schnitzeljagd als story,
 Waffen/Spielelemente werden nach und nach eingeführt  
   
 Geplante Spiel-Dauer zwischen 10 und 40 Stunden  
+
+Sources:
+Motion Tennis Cast ist ein Spiel das Motion capturing anwendet. Legt geringe Präzision nahe.
