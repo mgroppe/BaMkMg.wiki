@@ -8,18 +8,18 @@ Schrittzähler für normale Gegner, feste Punkte für Bosse (?)
 Motioncapturing mit Accelerometer  
 * verschiedene Bewegungen möglicherweise als verschiedene Waffen  
 * delay nach input damit feedback sichtbar ist  
-* * **Probleme:**   
-	* Präzision fragwürdig  
-	* Schlaggeschwindigkeit darf nicht hoch sein, Rutschgefahr  
-	* spaßig?  
-	* responsive?  
-	* **Optional (abhängig von Zeit/Präzision):**  
-	* blocken  
-	* Rätseleinlagen  
-	* winken/salutieren  
-	* Schlüssel drehen  
-	* Höheneinschätzung  
-	* zeigen  
+* **Probleme:**   
++ Präzision fragwürdig  
++ Schlaggeschwindigkeit darf nicht hoch sein, Rutschgefahr  
++ spaßig?  
++ responsive?  
+* **Optional (abhängig von Zeit/Präzision):**  
++ blocken  
++ Rätseleinlagen  
++ winken/salutieren  
++ Schlüssel drehen  
++ Höheneinschätzung  
++ zeigen  
 **Story, setting und fester progress**  
 Schnitzeljagd als story, 
  * feste GPS-Koordinaten, Abstandsmessung  
