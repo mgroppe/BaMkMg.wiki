@@ -5,6 +5,7 @@ Spielerlevel belohnt mehrfaches Besiegen der gleichen Gegner
 Schrittzähler für normale Gegner, feste Punkte für Bosse (?)  
 3D-Grafik/sprites von vorne  
 * recoloring von sprites, erstmal 5 normale + 5 Boss-sprites ins Auge fassen  
+
 Motioncapturing mit Accelerometer  
 * verschiedene Bewegungen möglicherweise als verschiedene Waffen  
 * delay nach input damit feedback sichtbar ist  
