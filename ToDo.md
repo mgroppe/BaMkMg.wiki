@@ -8,5 +8,4 @@ Martin:
 * smartphone von der Uni leihen
 
 Malte:
-* drawing tablet besorgen
 * erste sprites anfertigen
