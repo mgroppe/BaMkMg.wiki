@@ -1,6 +1,5 @@
 Beide:
-* Lifecycle aufsetzen
-* Präzision untersuchen
+* Testapp für Präzision schreiben
 * Unterteilungsalgorithmus entwerfen
 * hittrigger ausprobieren
 
