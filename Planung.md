@@ -1,6 +1,7 @@
 **(Fantasy)-AR-RPG mit Geocashing**
 
-**Karte**
+**Karte** 
+
 rumlaufen spawned random-encounter
 Vibration macht auf Gegner aufmerksam
 Gegnertyp ist gebietsabhängig
@@ -17,6 +18,7 @@ optional:
 * Zusatz-Bosse an festen Positionen
 
 **Story-Elemente:**
+
 Introduction
 Story-Fenster öffnet sich bei Story-Punkt
 story-Idee: Böser Zauberer hat Portal in Fantasy-Welt geöffnet, durch das Monster/Kultisten strömen. Spieler muss sie besiegen und das Portal schließen.
@@ -25,6 +27,7 @@ Features:
 * Autoscroll falls erforderlich
 
 **Kampf**
+
 Rundenbasierter Kampf mit verschiedenen Fähigkeiten
 3-4 Waffentypen, 4 Elemente, Rock-Paper-Scissor System
 Sieg powered Element up, abhängig vom Gegnertyp
