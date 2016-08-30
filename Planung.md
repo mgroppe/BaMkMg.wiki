@@ -1,20 +1,26 @@
 **(Fantasy)-AR-RPG mit Geocashing**
 
 **Karte** 
-
-rumlaufen spawned random-encounter
+Taverne für Quests
+rumlaufen spawned random-encounter auf der Karte
+Gegner auf Karte anklickbar, zeigt lvl/Schwierigkeit
 Vibration macht auf Gegner aufmerksam
-Gegnertyp ist gebietsabhängig
+Gegnertyp ist bedingt gebietsabhängig
 6-10 feste Storypunkte in Koblenz auf Karte
 Nähe zu Story-Punkten öffnet Story-Fenster
+
 Features:
 * Karte mit Punkten (Marker am Fensterrand zeigt Questziel an)
 * Map um Spieler zentriert (bewegt sich mit), Spieler Marker
-* Story-Punkte als feste Geo-Positionen in db
-* Abstandsmessung mit Story-Punkten
+* Story-Punkte+Taverne als feste Geo-Positionen in db
+* Monstersprite mit Daten und Option zu bekämpfen auf Karte wenn in Nähe
+* Abstandsmessung mit Story-Punkten und Spawnpoints
 * zweite Activity mit Questlog
+* 3. activity mit Inventar
 optional:
 * Sprite für Spieler-Position
+* 4. activity in Taverne mit Spielerliste/party
+
 * Zusatz-Bosse an festen Positionen
 
 **Story-Elemente:**
@@ -29,12 +35,12 @@ Features:
 **Kampf**
 
 Rundenbasierter Kampf mit verschiedenen Fähigkeiten
-3-4 Waffentypen, 4 Elemente, Rock-Paper-Scissor System
-Sieg powered Element up, abhängig vom Gegnertyp
+FFIV-Ansicht (schräger Hintergrund, Figuren von der Seite)
+Stats und Level-system, Items werden von Monstern/Quests spawned
 Boss-Encounter an Story-Punkten
-Story-Punkte steigert Gegner-Level
+Spielerlevel steigert Gegnerlevel?
 Features
-* Statuswerte (Angriff, HP, Element-Schwäche (Monster), Waffen-Schwäche (Monster))
+* Statuswerte (Angriff, HP)
 * database mit Gegner-Stats/level bzw Gegner-stats und level-Formel
 * db mit Spieler-stats/level bzw Spieler-stats und level-Formel
 * rundenbasiertes Kampfsystem
